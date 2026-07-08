@@ -1,43 +1,71 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Le Studio des Bertholets - Vue Lac du Bourget</title>
 
+<meta name="description" content="Studio de 38 m² avec jardin privatif, parking gratuit et vue sur le Lac du Bourget.">
 
-            T1 meublé de 38 m² tout confort au rez-de-chaussée d'une villa avec entrée indépendante, jardin privé et parking.
-          </p>
-          <div className='mt-8 flex justify-center gap-4'>
-            #contactRéserver</a>
-            <a href='#galerie' className='border border-white px-6 py-3 rounded-2xl'>Voir les photos</a>
-          </div>
-        </div>
-      </header>
+<style>
+body{
+font-family:Arial,sans-serif;
+margin:0;
+background:#fff;
+color:#333;
+}
+header{
+background:#264f8f;
+color:white;
+padding:60px;
+text-align:center;
+}
+section{
+max-width:1100px;
+margin:auto;
+padding:40px 20px;
+}
+.gallery{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+gap:15px;
+}
+.gallery img{
+width:100%;
+border-radius:10px;
+}
+footer{
+background:#222;
+color:white;
+text-align:center;
+padding:20px;
+}
+</style>
+</head>
+<body>
 
-              <ul className='space-y-2'>
-                <li>✅ T1 meublé de 38 m²</li>
-                <li>✅ 1 chambre avec lit double</li>
-                <li>✅ Lit bébé disponible</li>
-                <li>✅ Salle d'eau avec douche</li>
-                <li>✅ Accès Internet</li>
-                <li>✅ Entrée indépendante</li>
-                <li>✅ Jardin privatif</li>
-                <li>✅ Parking dans la propriété</li>
-              </ul>
-            </div>
-            <div className='bg-white p-6 rounded-3xl shadow'>
-              <h3 className='font-bold text-xl mb-3'>Situation idéale</h3>
-              <ul className='space-y-2'>
-                <li>📍 Le Bourget-du-Lac</li>
-                <li>📍 Vue sur le lac et les montagnes</li>
-                <li>📍 À 10 km de Chambéry</li>
-                <li>📍 À 10 km d'Aix-les-Bains</li>
-                <li>📍 Départs de balades à pied et à vélo</li>
-                <li>📍 Cadre campagne et nature</li>
-              </ul>
-            </div>
-          </div>
-        </div>
-        </div>
+<header>
+<h1>Le Studio des Bertholets</h1>
+<p>Vue Lac du Bourget</p>
+</header>
 
-          </div>
-        </div>
-      </section>
+<section>
+<h2>Bienvenue</h2>
+<p>
+Studio de 38 m² avec entrée indépendante,
+jardin privatif, parking privé et vue sur le Lac du Bourget.
+</p>
+</section>
 
+<section>
+<h2>Contact</h2>
+<p>📞 07 64 17 67 95</p>
+<p>📧 pperret3@wanadoo.fr</p>
+</section>
 
-    </div>
+<footer>
+© Le Studio des Bertholets
+</footer>
+
+</body>
+</html>
